@@ -1,1 +1,7 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'styles/variables';            // 1) suas variáveis primeiro
+@import 'bootstrap/scss/bootstrap';    // 2) bootstrap compila com suas cores
+:root { --pb-shadow: 0 10px 30px rgba(0,0,0,.08); }
+body { font-family: $font-family-sans-serif; }
+h1,h2,h3,h4 { font-family: $headings-font-family; }
+.btn-primary { box-shadow: var(--pb-shadow); }
+.card { border: 0; box-shadow: var(--pb-shadow); }
